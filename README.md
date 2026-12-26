@@ -1,6 +1,7 @@
 # NeuroVision 2.0 — EE5130 exhibition
 
 Static website built on the supplied Neuro-Vision-MNIST repository. The original ONNX models, HOG implementation, reference inputs, research notebooks and saved results are preserved. The original project's README is `ORIGINAL_README.md`. Original Gradio CNN plots are under `assets/original-cnn/`, with separate provenance. No retraining or new performance metrics are claimed.
+**Team Neuro Vision · University of Peradeniya · EE5130**
 
 ## Preview on Windows
 1. Extract this ZIP to a folder. Install Python 3 if needed.
