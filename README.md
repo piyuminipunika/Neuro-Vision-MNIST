@@ -117,6 +117,16 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). On Windows, use `py` in pla
 - **CNN figures.** The [original Part A training curves](assets/original-cnn/cnn_learning_source.txt) and error examples belong to a separate record. They should not be presented as the training history of CNN-03.
 - **Visualisations.** Run `python3 tools/generate_projections.py` and `python3 tools/generate_tsne.py` to regenerate the display maps. These scripts do not retrain classifiers or select clustering settings.
 
+## Team Contributions
+
+| Team member | Registration number | Contribution |
+| --- | --- | --- |
+| U. V. P. Nipunika | E/22/258 | Implemented and evaluated supervised classifiers, including classical machine learning models, an MLP and a CNN. Compared test accuracy, prediction time and classification errors. |
+| C. K. Samarasekara | E/22/345 | Developed the interactive NeuroVision website and conducted unsupervised learning experiments using K-Means, Gaussian mixture models and hierarchical clustering. |
+| V. L. Mudalige | E/22/238 | Co-authored the technical report. |
+| G. D. R. I. Wimalarathne | E/22/447 | Co-authored the technical report. |
+
+
 ## References
 
 - [MNIST dataset via torchvision](https://docs.pytorch.org/vision/stable/generated/torchvision.datasets.MNIST.html)
