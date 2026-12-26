@@ -123,8 +123,8 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). On Windows, use `py` in pla
 | --- | --- | --- |
 | U. V. P. Nipunika | E/22/258 | Implemented and evaluated supervised classifiers, including classical machine learning models, an MLP and a CNN. Compared test accuracy, prediction time and classification errors. |
 | C. K. Samarasekara | E/22/345 | Developed the interactive NeuroVision website and conducted unsupervised learning experiments using K-Means, Gaussian mixture models and hierarchical clustering. |
-| V. L. Mudalige | E/22/238 | Co-authored the technical report. |
-| G. D. R. I. Wimalarathne | E/22/447 | Co-authored the technical report. |
+| V. L. Mudalige | E/22/238 |	Technical report preparation and documentation. |
+| G. D. R. I. Wimalarathne | E/22/447 | 	Technical report preparation and documentation. |
 
 
 ## References
