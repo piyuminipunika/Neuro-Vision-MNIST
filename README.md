@@ -1,6 +1,6 @@
 # Neuro Vision — MNIST Machine Learning Lab
 
-**Team Neuro Vision · University of Ruhuna · EE5130**
+**Team Neuro Vision · University of Peradeniya · EE5130**
 
 Comparative Study of Supervised Classification and Unsupervised Clustering Techniques Using the MNIST Dataset.
 
